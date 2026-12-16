@@ -1,0 +1,42 @@
+{
+  "repo": "nasa-global-fireball-bolide-impacts",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "nasa_global_fireball_bolide_impacts.parquet",
+      "rows": 888,
+      "bytes": 19020,
+      "columns": [
+        {
+          "column": "时间",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "纬度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "经度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "高度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "速度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "辐射能量",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "撞击能量",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 888
+    }
+  ]
+}
